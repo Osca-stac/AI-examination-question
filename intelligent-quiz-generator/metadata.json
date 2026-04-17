@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Quiz Generator",
+  "description": "An AI-powered quiz generation platform supporting PDF, DOCX, and URL sourcing with multiple export formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
